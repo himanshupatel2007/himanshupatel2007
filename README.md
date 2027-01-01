@@ -27,7 +27,7 @@ B.Tech CSE '28 · Jabalpur, India · Open to SDE internships
 ### ERP platform · Business Samadhan
 *Production app with 5 modules (Products, Inventory, BOM, Quality Control, Finance) and 25+ pages*
 
-- Built **60+ reusable components** (forms, tables, workflow screens); new pages now compose existing parts instead of being written from scratch
+- Built **50+ reusable components** (forms, tables, workflow screens); new pages now compose existing parts instead of being written from scratch
 - Added **role-based access control** across modules: [FILL: where roles are stored, where they're enforced]
 - Handled server state with **TanStack Query**: [FILL: your caching/invalidation approach and one real bug it solved]
 - Migrated parts of the codebase from **JavaScript to TypeScript**
